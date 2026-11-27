@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Courier — a courier-pilot game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a1022;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+  }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    max-height: 100vh;
+    aspect-ratio: 16 / 9;
+    background: #1c2f5e;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Skyline Courier flight game"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
